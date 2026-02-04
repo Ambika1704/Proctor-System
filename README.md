@@ -250,11 +250,4 @@ The frontend is structured to easily integrate with backend APIs for:
 
 This project is part of the ProctorAI exam proctoring system.
 
-## 📞 Support
 
-For issues, questions, or feature requests, please contact the development team or open an issue in the repository.
-
----
-
-**Version**: 0.1.0  
-**Last Updated**: 2026
